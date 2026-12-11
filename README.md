@@ -1,117 +1,90 @@
 # 🎵 MBUD MUSIC
 
-\<p align="center">
-&#x20; \<b>A modern, lightweight music player for Windows.\</b>
-&#x20; \<br>
-&#x20; Designed for music lovers. Built with Rust.
-\</p>
+### A modern, lightweight music player for Windows.
 
-\<p align="center">
-&#x20; \<img src="assets/preview\.png" width="100%" alt="Mbud Music Application Preview">
-\</p>
+Discover, organize, and enjoy your music in one place.
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/VERSION-1.1.0-white?style=for-the-badge](https://img.shields.io/badge/VERSION-1.0.0-white?style=for-the-badge)">
-&#x20; \<img src="[https://img.shields.io/badge/PLATFORM-Windows-blue?style=for-the-badge](https://img.shields.io/badge/PLATFORM-Windows-blue?style=for-the-badge)">
-&#x20; \<img src="[https://img.shields.io/badge/BUILT%20WITH-Rust-orange?style=for-the-badge&logo=rust](https://img.shields.io/badge/BUILT%20WITH-Rust-orange?style=for-the-badge\&logo=rust)">
-&#x20; \<img src="[https://img.shields.io/badge/UI-egui-black?style=for-the-badge](https://img.shields.io/badge/UI-egui-black?style=for-the-badge)">
-\</p>
+![Mbud Music Preview](assets/preview.png)
 
-\<p align="center">
-&#x20; \<a href="#-features">Features\</a> •
-&#x20; \<a href="#-screenshots">Screenshots\</a> •
-&#x20; \<a href="#-installation">Installation\</a> •
-&#x20; \<a href="#-build-from-source">Build\</a> •
-&#x20; \<a href="#-keyboard-shortcuts">Shortcuts\</a>
-\</p>
+![Version](https://img.shields.io/badge/Version-1.0.0-white?style=flat-square)
+![Platform](https://img.shields.io/badge/Platform-Windows-blue?style=flat-square)
+![Language](https://img.shields.io/badge/Built%20With-Rust-orange?style=flat-square&logo=rust)
+![UI](https://img.shields.io/badge/UI-egui-black?style=flat-square)
 
 ---
 
 ## ✦ About
 
-**Mbud Music** is a modern desktop music player developed with Rust, featuring a clean interface, lightweight architecture, and a distraction-free listening experience.
+**Mbud Music** is a modern desktop music player developed with Rust.
 
-Designed around simplicity and functionality, Mbud Music brings your personal music collection together with an intuitive library, playback controls, playlists, and audio customization.
+Designed with a clean interface, lightweight architecture, and a distraction-free listening experience.
 
 No unnecessary clutter. Just your music.
 
 ## ✦ Features
 
 ### 🎧 Music Experience
-
 - Personal music library.
-- Music browsing and discovery interface.
+- Music discovery and browsing.
 - Album and artist organization.
-- Playlist creation and management.
-- Queue management.
-- Shuffle and repeat playback.
-- Gapless playback and crossfade.
+- Playlist management.
+- Playback queue.
+- Shuffle and repeat.
 - Mini player.
 - Playback progress and volume controls.
 
 ### 🎼 Audio & Customization
-
 - 10-band graphic equalizer.
-- Adjustable audio volume.
 - Sleep timer.
 - Album artwork support.
-- Black and white album artwork option.
-- Local lyrics support (`.lrc`).
-- Synchronized lyrics display.
+- Local `.lrc` lyrics support.
+- Synchronized lyrics.
+- Audio customization.
 
 ### ⚙️ Application
-
-- Modern dark and light themes.
+- Dark and light themes.
 - English and Indonesian languages.
 - Windows system tray integration.
 - Keyboard media controls.
-- Custom desktop interface.
 - Persistent application settings.
 
 ## ✦ Supported Audio Formats
 
-Mbud Music supports the following local audio formats:
-
 | Format | Extension |
-| ------ | --------- |
-| MP3    | `.mp3`    |
-| FLAC   | `.flac`   |
-| WAV    | `.wav`    |
-| OGG    | `.ogg`    |
-| AAC    | `.aac`    |
-| M4A    | `.m4a`    |
-| MP4    | `.mp4`    |
-| M4B    | `.m4b`    |
+|:---:|:---:|
+| MP3 | `.mp3` |
+| FLAC | `.flac` |
+| WAV | `.wav` |
+| OGG | `.ogg` |
+| AAC | `.aac` |
+| M4A | `.m4a` |
+| MP4 | `.mp4` |
+| M4B | `.m4b` |
 
 ## ✦ Screenshots
 
-\<p align="center">   \<img src="assets/preview\.png" width="100%" alt="Mbud Music Main Interface">   \<br>   \<i>Main application interface\</i> \</p>
+![Main Interface](assets/preview.png)
+
+*Explore — Main application interface.*
 
 ## ✦ Keyboard Shortcuts
 
-| Shortcut         | Action                  |
-| ---------------- | ----------------------- |
-| `Space`          | Play / Pause            |
-| `←`              | Seek backward 5 seconds |
-| `→`              | Seek forward 5 seconds  |
-| `Ctrl + ←`       | Previous track          |
-| `Ctrl + →`       | Next track              |
-| Media Play/Pause | Toggle playback         |
-| Media Next       | Next track              |
-| Media Previous   | Previous track          |
+| Shortcut | Action |
+|:---|:---|
+| `Space` | Play / Pause |
+| `←` | Seek backward 5 seconds |
+| `→` | Seek forward 5 seconds |
+| `Ctrl + ←` | Previous track |
+| `Ctrl + →` | Next track |
+| `Media Play/Pause` | Toggle playback |
+| `Media Next` | Next track |
+| `Media Previous` | Previous track |
 
 ## ✦ Lyrics Support
 
 Mbud Music supports local `.lrc` lyric files.
 
-To display lyrics:
-
-1. Prepare an `.lrc` file.
-2. Give it the same filename as your audio file.
-3. Place both files in the same directory.
-4. Play the corresponding track and open the Lyrics section.
-
-Example:
+Place the lyrics file in the same directory as its corresponding audio file.
 
 ```text
 Music/
@@ -121,42 +94,26 @@ Music/
 
 ## ✦ Installation
 
-Mbud Music supports Windows 10 and Windows 11.
+Mbud Music is designed for Windows 10 and Windows 11.
 
-Available build packages:
-
-| Package                      | Platform        |
-| ---------------------------- | --------------- |
-| `MbudMusic-Setup-x64.exe`    | Windows 64-bit  |
-| `MbudMusic-Setup-x86.exe`    | Windows 32-bit  |
-| `MbudMusic-Portable-x64.zip` | Portable 64-bit |
-| `MbudMusic-Portable-x86.zip` | Portable 32-bit |
-
-### Portable Version
-
-1. Download the portable ZIP package.
-2. Extract the archive.
-3. Open the extracted folder.
-4. Run `mbud-music.exe`.
-
-> **Windows SmartScreen:** The application is not digitally signed. Windows may display an unknown publisher warning when launching it.
+1. Download the application package.
+2. Extract the portable archive or run the installer.
+3. Launch Mbud Music.
+4. Start enjoying your music.
 
 ## ✦ Build From Source
 
-Mbud Music is built using Rust and Cargo.
-
 ### Requirements
-
-- Rust toolchain
+- Rust
 - Cargo
-- Visual Studio Build Tools (Windows MSVC)
-- Git Bash (for the Windows build script)
-- `zip` utility
+- Visual Studio Build Tools (MSVC)
+- Git Bash
+- ZIP utility
 
 ### Clone Repository
 
 ```bash
-git clone git clone https://github.com/mbun/mbud-music.git
+git clone https://github.com/mbudnun/Mbud-Music.git
 cd mbud-music
 ```
 
@@ -168,105 +125,61 @@ rustup target add x86_64-pc-windows-msvc i686-pc-windows-msvc
 
 ### Build
 
-Run the build script using Git Bash:
-
 ```bash
 TOOLCHAIN=msvc ./build.sh
 ```
 
-Build artifacts will be generated inside:
+Build output will be generated in the `dist/` directory.
 
-```text
-dist/
-```
+## ✦ Technology Stack
 
-For Linux cross-compilation, install `mingw-w64`, the corresponding Rust Windows GNU targets, and `zip`, then run:
-
-```bash
-./build.sh
-```
+| Technology | Purpose |
+|:---|:---|
+| Rust | Core application |
+| egui / eframe | Desktop interface |
+| rodio | Audio playback |
+| Symphonia | Audio decoding |
+| Lofty | Audio metadata |
+| Serde | Data serialization |
 
 ## ✦ Project Structure
 
 ```text
-mbud-music/
-│
+Mbud-Music/
 ├── app/
 │   └── src/
-│       ├── app.rs
-│       ├── audio.rs
-│       ├── covers.rs
-│       ├── eq.rs
-│       ├── library.rs
-│       ├── lyrics.rs
-│       ├── player_bar.rs
-│       ├── store.rs
-│       ├── system.rs
-│       └── views.rs
-│
 ├── ui/
 │   └── src/
-│       ├── icons.rs
-│       ├── platform.rs
-│       ├── theme.rs
-│       ├── widgets.rs
-│       └── window.rs
-│
 ├── setup/
 │   └── src/
-│       ├── install.rs
-│       └── main.rs
-│
 ├── assets/
-│   ├── logo.png
-│   ├── logo.svg
-│   ├── logo.ico
-│   └── Inter-LICENSE.txt
-│
 ├── Cargo.toml
 ├── Cargo.lock
 ├── build.sh
 └── README.md
 ```
 
-## ✦ Technology Stack
-
-| Technology    | Purpose                          |
-| ------------- | -------------------------------- |
-| Rust          | Core application development     |
-| egui / eframe | Desktop user interface           |
-| rodio         | Audio playback                   |
-| Symphonia     | Audio format decoding            |
-| Lofty         | Audio metadata                   |
-| Serde         | Data serialization               |
-| image         | Image and album artwork handling |
-
 ## ✦ Development Status
 
-Mbud Music is an actively developed project.
+Mbud Music is continuously evolving.
 
-Some planned features are not implemented yet:
+Planned improvements include:
 
-- Online music sources and internet radio.
+- Online music sources.
 - Playlist import and export.
 - Audio visualizer.
 - Automatic updates.
 - OPUS audio support.
-- SQLite-based music library indexing.
-- System media controls integration (SMTC).
+- SQLite music library indexing.
 
 ## ✦ License
 
-The repository includes the Inter font license in `assets/Inter-LICENSE.txt`.
+The Inter font license is included in `assets/Inter-LICENSE.txt`.
 
-A separate license for the application source code should be specified by the repository owner.
+Please refer to the repository for application licensing information.
 
 ---
 
-\<p align="center">
-&#x20; \<b>MBUD MUSIC\</b>
-&#x20; \<br>
-&#x20; A better way to enjoy your music.
-&#x20; \<br>\<br>
-&#x20; \<sub>Built with Rust. Designed for music lovers.\</sub>
-\</p>
+### MBUD MUSIC
+
+*Built with Rust. Designed for music lovers.*
